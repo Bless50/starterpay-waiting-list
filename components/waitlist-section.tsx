@@ -137,7 +137,7 @@ export function WaitlistSection() {
                   <Input
                     id="university"
                     type="text"
-                    placeholder="e.g., University of Lagos, Covenant University"
+                    placeholder="e.g., university of ...."
                     value={university}
                     onChange={(e) => setUniversity(e.target.value)}
                     disabled={isLoading}
